@@ -1,0 +1,26 @@
+<app-page-layout
+  [title]="'Dashboard'"
+  [subtitle]="'Visão geral da Atenção Primária'">
+
+  @if (dashboardService.dashboard(); as dashboard) {
+
+    <app-coverage-chart
+      [dashboard]="dashboard">
+    </app-coverage-chart>
+
+    <app-attendance-chart
+      [dashboard]="dashboard">
+    </app-attendance-chart>
+
+    <!-- <app-age-distribution-chart
+      [dashboard]="dashboard">
+    </app-age-distribution-chart> 
+
+    <app-territory-chart
+      [dashboard]="dashboard">
+    </app-territory-chart>
+  -->
+
+  }
+
+</app-page-layout>

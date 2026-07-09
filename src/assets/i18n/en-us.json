@@ -1,0 +1,12 @@
+{
+  "menu": {
+    "dashboard": "Dashboard",
+    "indicators": "Indicators",
+    "patients": "Patients",
+    "professionals": "Professionals",
+    "teams": "Teams",
+    "territory": "Territory",
+    "reports": "Reports",
+    "settings": "Settings"
+  }
+}

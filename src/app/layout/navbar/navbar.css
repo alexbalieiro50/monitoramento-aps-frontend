@@ -1,0 +1,55 @@
+.navbar {
+  height: 64px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 24px;
+
+  background: white;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar-left {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.page-title {
+  margin: 0;
+
+  font-size: 22px;
+
+  font-weight: 600;
+}
+
+.navbar-center {
+  flex: 1;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.search-field {
+  width: 350px;
+}
+
+.search-field .mat-mdc-form-field-subscript-wrapper {
+  display: none;
+}
+
+.navbar-right {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}

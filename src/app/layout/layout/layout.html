@@ -1,0 +1,20 @@
+<mat-sidenav-container class="layout-container">
+  <mat-sidenav
+    mode="side"
+    opened
+    class="sidebar-container"
+    [class.collapsed]="layoutService.sidebarCollapsed()"
+    >>
+    <app-sidebar [collapsed]="layoutService.sidebarCollapsed()"> </app-sidebar>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <app-navbar (toggleSidebar)="layoutService.toggleSidebar()"> </app-navbar>
+
+    <main class="content">
+      <router-outlet />
+    </main>
+
+    <app-footer />
+  </mat-sidenav-content>
+</mat-sidenav-container>

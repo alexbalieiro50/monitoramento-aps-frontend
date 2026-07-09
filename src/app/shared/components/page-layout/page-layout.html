@@ -1,0 +1,23 @@
+<div class="page">
+  <header class="page-header">
+    <div>
+      <h1>
+        {{ title() }}
+      </h1>
+
+      @if (subtitle()) {
+        <p>
+          {{ subtitle() }}
+        </p>
+      }
+    </div>
+
+    <div class="page-actions">
+      <ng-content select="[actions]"></ng-content>
+    </div>
+  </header>
+
+  <section class="page-content">
+    <ng-content></ng-content>
+  </section>
+</div>

@@ -1,0 +1,7 @@
+/* You can add global styles to this file, and also import other style files */
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+@import './styles/_variables.css';
+@import './styles/_components.css';
+@import './styles/_spacing.css';
+@import './styles/_typography.css';
+@import './styles/_utilities.css';

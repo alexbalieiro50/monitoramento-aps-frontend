@@ -1,0 +1,48 @@
+.chart-card {
+  display: flex;
+  flex-direction: column;
+
+  background: var(--surface-color);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 16px;
+
+  padding: 24px;
+
+  gap: 24px;
+}
+
+.chart-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.chart-header h3 {
+  margin: 0;
+
+  font-size: 1.1rem;
+
+  font-weight: 600;
+}
+
+.chart-header p {
+  margin-top: 4px;
+
+  color: var(--text-secondary);
+
+  font-size: 0.9rem;
+}
+
+.chart-body {
+  min-height: 320px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}

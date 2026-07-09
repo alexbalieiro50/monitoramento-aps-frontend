@@ -1,0 +1,22 @@
+:root {
+  /* Cores principais */
+  --color-primary: #1976d2;
+  --color-primary-hover: #1565c0;
+
+  /* Fundo */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  /* Texto */
+  --color-text: #111827;
+  --color-text-secondary: #806b70;
+
+  /* Bordas */
+  --color-border: #e5e7eb;
+
+  /* Estados */
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-error: #dc2626;
+  --color-info: #0284c7;
+}

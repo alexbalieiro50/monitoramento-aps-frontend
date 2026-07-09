@@ -1,0 +1,17 @@
+<div class="chart-card">
+  <header class="chart-header">
+    <div>
+      <h3>{{ title() }}</h3>
+
+      @if (subtitle()) {
+        <p>{{ subtitle() }}</p>
+      }
+    </div>
+
+    <ng-content select="[actions]" />
+  </header>
+
+  <div class="chart-body">
+    <ng-content />
+  </div>
+</div>

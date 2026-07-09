@@ -1,0 +1,1 @@
+export type ChartCategory = string;

@@ -1,0 +1,15 @@
+<section class="section">
+  <header class="section-header">
+    <div>
+      <h2>{{ title() }}</h2>
+
+      @if (subtitle()) {
+        <p>{{ subtitle() }}</p>
+      }
+    </div>
+  </header>
+
+  <div class="section-content">
+    <ng-content />
+  </div>
+</section>

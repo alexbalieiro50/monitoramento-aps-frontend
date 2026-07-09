@@ -1,0 +1,19 @@
+.layout-container {
+  height: 100vh;
+}
+
+.sidebar-container {
+  width: 280px;
+
+  transition: width 0.25s ease;
+}
+
+.sidebar-container.collapsed {
+  width: 72px;
+}
+
+.content {
+  padding: 24px;
+  background: #f8fafc;
+  min-height: calc(100vh - 64px);
+}

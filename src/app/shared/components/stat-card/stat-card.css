@@ -1,0 +1,83 @@
+.stat-card {
+  padding: 24px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+  transition: 0.25s;
+
+  cursor: pointer;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.header {
+  display: flex;
+
+  justify-content: space-between;
+}
+
+.icon {
+  width: 52px;
+
+  height: 52px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: white;
+}
+
+.icon.primary {
+  background: #1976d2;
+}
+
+.icon.success {
+  background: #2e7d32;
+}
+
+.icon.warning {
+  background: #ed6c02;
+}
+
+.icon.danger {
+  background: #d32f2f;
+}
+
+.icon.info {
+  background: #0288d1;
+}
+
+.title {
+  font-size: 0.9rem;
+
+  color: #6b7280;
+}
+
+.value {
+  margin: 8px 0;
+
+  font-size: 2rem;
+
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #9ca3af;
+
+  font-size: 0.85rem;
+}

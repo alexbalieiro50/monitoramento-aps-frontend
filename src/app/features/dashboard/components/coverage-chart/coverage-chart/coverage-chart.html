@@ -1,0 +1,11 @@
+template: `
+  @if (chartConfig(); as config) {
+    <app-line-chart 
+      [config]="config"
+      [options]="options">
+    </app-line-chart>
+  } @else {
+    <!-- Exibe um estado de carregamento opcional do seu Design System -->
+    <div class="loading-placeholder">Carregando gráfico de cobertura...</div>
+  }
+`

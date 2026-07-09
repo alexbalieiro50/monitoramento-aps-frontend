@@ -1,0 +1,45 @@
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="logo">
+      <mat-icon>health_and_safety</mat-icon>
+
+      <div class="logo-text">
+        @if (!collapsed) {
+          <span class="title"> Monitoramento APS </span>
+
+          <span class="subtitle"> Secretaria de Saúde </span>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar-menu">
+    @for (group of menu; track group.title) {
+      <div class="menu-group">
+        @if (!layoutService.sidebarCollapsed()) {
+          <span class="group-title">{{ group.title }}</span>
+        }
+
+        <mat-nav-list>
+          @for (item of group.items; track item.label) {
+            <a mat-list-item [routerLink]="item.route" routerLinkActive="active">
+              <mat-icon matListItemIcon>
+                {{ item.icon }}
+              </mat-icon>
+
+              @if (!collapsed) {
+                <span matListItemTitle>
+                  {{ item.label }}
+                </span>
+              }
+            </a>
+          }
+        </mat-nav-list>
+      </div>
+    }
+  </div>
+
+  <div class="sidebar-footer">
+    <small>Versão 1.0.0</small>
+  </div>
+</div>

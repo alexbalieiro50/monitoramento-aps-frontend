@@ -1,0 +1,15 @@
+.page-container {
+  padding: var(--space-6);
+}
+
+.page-title {
+  margin-bottom: var(--space-6);
+  color: var(--color-text);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: var(--space-6);
+}
