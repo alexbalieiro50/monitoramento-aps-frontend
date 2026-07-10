@@ -1,4 +1,4 @@
-import { IndicatorPeriodDto } from '../shared';
+import { PeriodicityDto } from '../shared';
 
 export interface IndicatorResponse {
   id: string;
@@ -6,6 +6,6 @@ export interface IndicatorResponse {
   name: string;
   description: string;
   unit: string;
-  periodicity: IndicatorPeriodDto;
+  periodicity: PeriodicityDto;
   goal: number;
 }

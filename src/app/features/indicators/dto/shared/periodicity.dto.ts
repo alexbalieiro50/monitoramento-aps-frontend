@@ -1,4 +1,4 @@
-export type IndicatorPeriodDto =
+export type PeriodicityDto =
   | 'monthly'
   | 'quarterly'
   | 'four-monthly'

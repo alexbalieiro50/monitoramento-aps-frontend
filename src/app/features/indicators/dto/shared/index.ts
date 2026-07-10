@@ -1,1 +1,1 @@
-export * from './indicator-period.dto';
+export * from './periodicity.dto';
