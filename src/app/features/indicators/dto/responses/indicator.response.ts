@@ -1,3 +1,8 @@
+import {
+  IndicatorGroupResponse,
+  IndicatorPeriodResponse,
+  MethodologyResponse
+} from '.';
 import { PeriodicityDto } from '../shared';
 
 export interface IndicatorResponse {
@@ -7,5 +12,8 @@ export interface IndicatorResponse {
   description: string;
   unit: string;
   periodicity: PeriodicityDto;
-  goal: number;
+  group: IndicatorGroupResponse;
+  methodology: MethodologyResponse;
+  active: boolean;
+  periods: IndicatorPeriodResponse[];
 }

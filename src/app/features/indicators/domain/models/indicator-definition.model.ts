@@ -1,5 +1,5 @@
 import { Periodicity } from '../types/periodicity.type';
-import { IndicatorCode, PeriodValue } from '../value-objects';
+import { IndicatorCode } from '../value-objects';
 import { IndicatorGroup } from './indicator-group.model';
 import { Methodology } from './methodology.model';
 
@@ -13,5 +13,4 @@ export interface IndicatorDefinition {
   group: IndicatorGroup;
   methodology: Methodology;
   active: boolean;
-  periods: PeriodValue[];
 }

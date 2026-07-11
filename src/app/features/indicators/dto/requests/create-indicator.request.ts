@@ -1,10 +1,10 @@
-import { IndicatorPeriodDto } from '../shared';
+import { PeriodicityDto } from '../shared';
 
 export interface CreateIndicatorRequest {
   code: string;
   name: string;
   description: string;
   unit: string;
-  periodicity: IndicatorPeriodDto;
+  periodicity: PeriodicityDto;
   goal: number;
 }
